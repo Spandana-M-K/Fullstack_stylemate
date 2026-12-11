@@ -7,17 +7,17 @@ const {
   getItems,
   updateItem,
   deleteItem,
-} = require("../controllers/wardrobecontroller");
+} = require("../controllers/wardrobeController");
 
-const authMiddleware = require("../middleware/authmiddleware");
-const upload = require("../middleware/uploadMiddleware");
+const authmiddleware = require("../middleware/authmiddleware");
+const upload = require("../middleware/uploadmiddleware");
 
 // Add wardrobe item with image
-router.post("/", authMiddleware, upload.single("image"), addItem);
+router.post("/", authmiddleware, upload.single("image"), addItem);
 
 // Other wardrobe operations
-router.get("/", authMiddleware, getItems);
-router.put("/:id", authMiddleware, upload.single("image"), updateItem);
-router.delete("/:id", authMiddleware, deleteItem);
+router.get("/", authmiddleware, getItems);
+router.put("/:id", authmiddleware, upload.single("image"), updateItem);
+router.delete("/:id", authmiddleware, deleteItem);
 
 module.exports = router;

@@ -1,7 +1,7 @@
 
 const jwt = require("jsonwebtoken");
 
-const authMiddleware = (req, res, next) => {
+const authmiddleware = (req, res, next) => {
   try {
     const authHeader = req.headers.authorization;
 
@@ -25,4 +25,4 @@ const authMiddleware = (req, res, next) => {
   }
 };
 
-module.exports = authMiddleware;
+module.exports = authmiddleware;
