@@ -1,0 +1,150 @@
+
+.wardrobe-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #382c25;
+}
+
+.wardrobe-navbar {
+  height: 75px;
+  padding: 0 8%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wardrobe-navbar h2 {
+  color: #805b46;
+  font-size: 27px;
+}
+
+.wardrobe-navbar div {
+  display: flex;
+  gap: 25px;
+}
+
+.wardrobe-navbar a {
+  text-decoration: none;
+  color: #805b46;
+  font-weight: bold;
+}
+
+.wardrobe-header {
+  padding: 55px 8%;
+  background: #eadfd2;
+}
+
+.wardrobe-header h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.wardrobe-header p {
+  color: #76685e;
+  margin-bottom: 25px;
+}
+
+.add-clothes-btn {
+  display: inline-block;
+  background: #805b46;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+
+.wardrobe-content {
+  padding: 45px 8%;
+}
+
+.wardrobe-content h2 {
+  margin-bottom: 25px;
+}
+
+.category-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.category-filters button {
+  padding: 10px 22px;
+  border: 1px solid #805b46;
+  border-radius: 25px;
+  background: white;
+  color: #805b46;
+  cursor: pointer;
+}
+
+.category-filters button.active {
+  background: #805b46;
+  color: white;
+}
+
+.clothes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.clothing-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 20px #0000000a;
+}
+
+.clothing-icon {
+  height: 150px;
+  background: #f1e8df;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 75px;
+}
+
+.clothing-card h3 {
+  margin-top: 18px;
+}
+
+.clothing-card p {
+  color: #88786c;
+  margin: 8px 0 15px;
+}
+
+.delete-btn {
+  background: #a34d42;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empty-message {
+  color: #88786c;
+  padding: 25px 0;
+}
+
+.wardrobe-footer {
+  background: #382c25;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 700px) {
+  .clothes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .clothes-grid {
+    grid-template-columns: 1fr;
+  }
+}

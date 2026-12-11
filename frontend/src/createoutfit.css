@@ -1,0 +1,152 @@
+
+.create-outfit-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #382c25;
+}
+
+.outfit-navbar {
+  min-height: 75px;
+  padding: 0 8%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.outfit-navbar h2 {
+  color: #805b46;
+  font-size: 27px;
+}
+
+.outfit-navbar div {
+  display: flex;
+  gap: 25px;
+}
+
+.outfit-navbar a {
+  text-decoration: none;
+  color: #805b46;
+  font-weight: bold;
+}
+
+.outfit-header {
+  padding: 45px 20px;
+  background: #eadfd2;
+  text-align: center;
+}
+
+.outfit-header h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.outfit-header p {
+  color: #76685e;
+}
+
+.outfit-content {
+  padding: 40px 8%;
+}
+
+.outfit-name {
+  width: 100%;
+  max-width: 400px;
+  padding: 14px;
+  margin-bottom: 30px;
+  border: 1px solid #d9c9bc;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #382c25;
+}
+
+.outfit-content h2 {
+  margin-bottom: 25px;
+}
+
+.outfit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 25px;
+}
+
+.outfit-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.outfit-card.selected {
+  border-color: #805b46;
+  background: #f1e8df;
+}
+
+.outfit-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.outfit-card h3 {
+  margin: 12px 0 6px;
+}
+
+.outfit-card p {
+  margin: 5px;
+  color: #76685e;
+}
+
+.outfit-card button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #805b46;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.no-clothes {
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.no-clothes a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #805b46;
+}
+
+.outfit-actions {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.outfit-actions button {
+  margin-top: 15px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 7px;
+  background: #805b46;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .outfit-navbar {
+    padding: 15px 5%;
+  }
+
+  .outfit-content {
+    padding: 25px 5%;
+  }
+}

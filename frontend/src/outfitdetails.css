@@ -1,0 +1,136 @@
+
+.outfit-details-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #382c25;
+}
+
+.details-navbar {
+  min-height: 75px;
+  padding: 15px 8%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details-navbar h2 {
+  color: #805b46;
+  font-size: 27px;
+}
+
+.details-navbar div {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.details-navbar a {
+  text-decoration: none;
+  color: #805b46;
+  font-weight: bold;
+}
+
+.details-header {
+  padding: 45px 20px;
+  background: #eadfd2;
+  text-align: center;
+}
+
+.details-header h1 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.details-header p {
+  color: #76685e;
+}
+
+.details-content {
+  padding: 40px 8%;
+}
+
+.details-content h2 {
+  margin-bottom: 25px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.details-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.details-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #faf7f2;
+}
+
+.details-card h3 {
+  margin: 15px 0 10px;
+}
+
+.details-card p {
+  color: #76685e;
+  margin: 6px 0;
+}
+
+.details-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.back-btn,
+.details-actions button {
+  padding: 13px 24px;
+  border: none;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.back-btn {
+  background: #805b46;
+  color: white;
+}
+
+.details-actions button {
+  background: #a34d43;
+  color: white;
+}
+
+.details-empty {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.details-empty a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #805b46;
+}
+
+@media (max-width: 600px) {
+  .details-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .details-content {
+    padding: 25px 5%;
+  }
+}

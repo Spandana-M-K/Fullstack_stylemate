@@ -1,0 +1,145 @@
+
+.saved-outfits-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #382c25;
+}
+
+.saved-navbar {
+  min-height: 75px;
+  padding: 15px 8%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.saved-navbar h2 {
+  color: #805b46;
+  font-size: 27px;
+}
+
+.saved-navbar div {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.saved-navbar a {
+  text-decoration: none;
+  color: #805b46;
+  font-weight: bold;
+}
+
+.saved-header {
+  padding: 45px 20px;
+  background: #eadfd2;
+  text-align: center;
+}
+
+.saved-header h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.saved-header p {
+  color: #76685e;
+}
+
+.saved-content {
+  padding: 40px 8%;
+}
+
+.empty-outfits {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.empty-outfits p {
+  margin: 15px 0;
+  color: #76685e;
+}
+
+.empty-outfits a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  background: #805b46;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.saved-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.saved-card h2 {
+  margin-bottom: 20px;
+  color: #805b46;
+}
+
+.saved-items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.saved-item {
+  text-align: center;
+}
+
+.saved-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background: #faf7f2;
+  border-radius: 8px;
+}
+
+.saved-item h4 {
+  margin-top: 8px;
+}
+
+.saved-item p {
+  color: #76685e;
+  font-size: 14px;
+}
+
+.delete-outfit-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px;
+  background: #a34d43;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .saved-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .saved-navbar div {
+    justify-content: center;
+  }
+
+  .saved-content {
+    padding: 25px 5%;
+  }
+}

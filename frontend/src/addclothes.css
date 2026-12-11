@@ -1,0 +1,142 @@
+
+.add-clothes-page {
+  min-height: 100vh;
+  background: #faf7f2;
+  color: #382c25;
+}
+
+.add-navbar {
+  min-height: 75px;
+  padding: 0 8%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.add-navbar h2 {
+  color: #805b46;
+  font-size: 27px;
+}
+
+.add-navbar div {
+  display: flex;
+  gap: 25px;
+}
+
+.add-navbar a {
+  text-decoration: none;
+  color: #805b46;
+  font-weight: bold;
+}
+
+.add-header {
+  padding: 45px 8%;
+  background: #eadfd2;
+  text-align: center;
+}
+
+.add-header h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.add-header p {
+  color: #76685e;
+}
+
+.add-form-container {
+  display: flex;
+  justify-content: center;
+  padding: 45px 20px;
+}
+
+.clothes-form {
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px #00000010;
+  display: flex;
+  flex-direction: column;
+}
+
+.clothes-form label {
+  font-weight: bold;
+  margin: 15px 0 8px;
+  color: #382c25;
+}
+
+.clothes-form input,
+.clothes-form select {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 12px;
+  border: 1px solid #d9c9bc;
+  border-radius: 7px;
+  font-size: 16px;
+  background-color: white;
+  color: #382c25;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.clothes-form input:focus,
+.clothes-form select:focus {
+  outline: 2px solid #805b46;
+  border-color: #805b46;
+}
+
+.image-preview {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.image-preview img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f1e8df;
+}
+
+.save-clothes-btn {
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #805b46;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-clothes-btn:hover {
+  background: #62432f;
+}
+
+.cancel-link {
+  margin-top: 18px;
+  text-align: center;
+  color: #805b46;
+  text-decoration: none;
+}
+
+.add-footer {
+  padding: 22px;
+  text-align: center;
+  background: #382c25;
+  color: white;
+}
+
+@media (max-width: 500px) {
+  .clothes-form {
+    padding: 22px;
+  }
+
+  .add-navbar {
+    padding: 15px 5%;
+  }
+}
