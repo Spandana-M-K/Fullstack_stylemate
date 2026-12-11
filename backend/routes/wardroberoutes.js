@@ -10,7 +10,7 @@ const {
 } = require("../controllers/wardrobeController");
 
 const authmiddleware = require("../middleware/authmiddleware");
-const upload = require("../middleware/uploadmiddleware");
+const upload = require("../middleware/uploadMiddleware");
 
 // Add wardrobe item with image
 router.post("/", authmiddleware, upload.single("image"), addItem);
